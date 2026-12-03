@@ -19,7 +19,7 @@
 I'm a native mobile developer from Karachi with **3+ years** of building Android apps in **Kotlin** and iOS apps in **Swift / SwiftUI**. I care about apps that feel fast, look clean, and get used every day.
 
 - 📱 **Android Developer @ PakData** on **Quran Majeed** (10M+ downloads)
-- 🚀 **Founder of LegendarySZ Apps**: **16+ apps and games live** on Google Play and the App Store, **30K+ downloads**. I do the product, design, code, testing, publishing, ASO and analytics myself.
+- 🚀 **Founder of LegendarySZ Apps**: **18 apps and games live** on Google Play and the App Store, **30K+ downloads**. I do the product, design, code, testing, publishing, ASO and analytics myself.
 - 🔒 The code for my live apps is in **private repos**, so most of the green squares below come from private work.
 
 ---
@@ -73,12 +73,12 @@ I'm a native mobile developer from Karachi with **3+ years** of building Android
 <td align="center" width="25%"><a href="https://play.google.com/store/apps/details?id=com.legendarysz.stack"><img src="assets/icons/stack.png" width="76" alt="Stack Tower"></a><br><b>Stack Tower</b><br><sub>Tap to build high</sub><br><sub><a href="https://play.google.com/store/apps/details?id=com.legendarysz.stack">Android</a> · <a href="https://apps.apple.com/us/app/stack-block-tower-stacking/id6814873793">iOS</a></sub></td>
 <td align="center" width="25%"><a href="https://play.google.com/store/apps/details?id=com.legendarysz.game2048"><img src="assets/icons/game2048.png" width="76" alt="2048 Mergewise"></a><br><b>2048 / Mergewise</b><br><sub>A clock tower to fix</sub><br><sub><a href="https://play.google.com/store/apps/details?id=com.legendarysz.game2048">Android</a> · <a href="https://apps.apple.com/us/app/mergewise-clock-tower-puzzle/id6816468827">iOS</a></sub></td>
 <td align="center" width="25%"><a href="https://play.google.com/store/apps/details?id=com.legendarysz.arrows"><img src="assets/icons/arrows.png" width="76" alt="Arrows"></a><br><b>Arrows</b><br><sub>A fireworks tap puzzle</sub><br><sub><a href="https://play.google.com/store/apps/details?id=com.legendarysz.arrows">Android</a></sub></td>
-<td align="center" width="25%"><a href="https://play.google.com/store/apps/details?id=com.legendarysz.brewpop"><img src="assets/icons/brewpop.png" width="76" alt="Brew Pop"></a><br><b>Brew Pop</b><br><sub>Water sort in a potion shop</sub><br><sub><a href="https://play.google.com/store/apps/details?id=com.legendarysz.brewpop">Android</a></sub></td>
+<td align="center" width="25%"><a href="https://play.google.com/store/apps/details?id=com.legendarysz.brewpop"><img src="assets/icons/brewpop.png" width="76" alt="Brew Pop"></a><br><b>Brew Pop</b><br><sub>Water sort in a potion shop</sub><br><sub><a href="https://play.google.com/store/apps/details?id=com.legendarysz.brewpop">Android</a> · <a href="https://apps.apple.com/us/app/brew-pop-pips-potion-shop/id6820856910">iOS</a></sub></td>
 </tr>
 <tr>
 <td align="center"><a href="https://play.google.com/store/apps/details?id=com.legendarysz.birdfiesta"><img src="assets/icons/birdfiesta.png" width="76" alt="Bird Fiesta"></a><br><b>Bird Fiesta</b><br><sub>Pixel picture puzzles</sub><br><sub><a href="https://play.google.com/store/apps/details?id=com.legendarysz.birdfiesta">Android</a></sub></td>
 <td align="center"><a href="https://play.google.com/store/apps/details?id=com.legendarysz.jigsaw"><img src="assets/icons/puzzlewise.png" width="76" alt="Puzzlewise"></a><br><b>Puzzlewise</b><br><sub>250+ HD jigsaw paintings</sub><br><sub><a href="https://play.google.com/store/apps/details?id=com.legendarysz.jigsaw">Android</a></sub></td>
-<td align="center"><img src="assets/icons/pipetune.png" width="76" alt="Pipetune"><br><b>Pipetune</b><br><sub>Every pipe plays a note</sub><br><sub>Coming in December</sub></td>
+<td align="center"><a href="https://play.google.com/store/apps/details?id=com.legendarysz.pipetune"><img src="assets/icons/pipetune.png" width="76" alt="Pipetune"></a><br><b>Pipetune</b><br><sub>Every stream plays a note</sub><br><sub><a href="https://play.google.com/store/apps/details?id=com.legendarysz.pipetune">Android</a></sub></td>
 <td align="center"><a href="https://legendaryszapps.netlify.app/?utm_source=github"><img src="assets/crest.png" width="76" alt="LegendarySZ Apps"></a><br><b>All apps</b><br><sub>legendaryszapps.netlify.app</sub></td>
 </tr>
 </table>
