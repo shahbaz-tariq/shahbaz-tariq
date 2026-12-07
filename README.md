@@ -19,7 +19,7 @@
 I'm a native mobile developer from Karachi with **3+ years** of building Android apps in **Kotlin** and iOS apps in **Swift / SwiftUI**. I care about apps that feel fast, look clean, and get used every day.
 
 - 📱 **Android Developer @ PakData** on **Quran Majeed** (10M+ downloads)
-- 🚀 **Founder of LegendarySZ Apps**: **20 apps and games live** on Google Play and the App Store, **30K+ downloads**. I do the product, design, code, testing, publishing, ASO and analytics myself.
+- 🚀 **Founder of LegendarySZ Apps**: **21 apps and games live** on Google Play and the App Store, **30K+ downloads**. I do the product, design, code, testing, publishing, ASO and analytics myself.
 - 🔒 The code for my live apps is in **private repos**, so most of the green squares below come from private work.
 
 ---
@@ -78,7 +78,10 @@ I'm a native mobile developer from Karachi with **3+ years** of building Android
 <tr>
 <td align="center"><a href="https://play.google.com/store/apps/details?id=com.legendarysz.birdfiesta"><img src="assets/icons/birdfiesta.png" width="76" alt="Bird Fiesta"></a><br><b>Bird Fiesta</b><br><sub>Pixel picture puzzles</sub><br><sub><a href="https://play.google.com/store/apps/details?id=com.legendarysz.birdfiesta">Android</a></sub></td>
 <td align="center"><a href="https://play.google.com/store/apps/details?id=com.legendarysz.jigsaw"><img src="assets/icons/puzzlewise.png" width="76" alt="Puzzlewise"></a><br><b>Puzzlewise</b><br><sub>250+ HD jigsaw paintings</sub><br><sub><a href="https://play.google.com/store/apps/details?id=com.legendarysz.jigsaw">Android</a></sub></td>
-<td align="center"><a href="https://play.google.com/store/apps/details?id=com.legendarysz.pipetune"><img src="assets/icons/pipetune.png" width="76" alt="Pipetune"></a><br><b>Pipetune</b><br><sub>Every stream plays a note</sub><br><sub><a href="https://play.google.com/store/apps/details?id=com.legendarysz.pipetune">Android</a></sub></td>
+<td align="center"><a href="https://play.google.com/store/apps/details?id=com.legendarysz.pipetune"><img src="assets/icons/pipetune.png" width="76" alt="Pipetune"></a><br><b>Pipetune</b><br><sub>Every stream plays a note</sub><br><sub><a href="https://play.google.com/store/apps/details?id=com.legendarysz.pipetune">Android</a> · <a href="https://apps.apple.com/us/app/pipetune-connect-dots-music/id6835914999">iOS</a></sub></td>
+<td align="center"><a href="https://apps.apple.com/app/id6843610920"><img src="assets/icons/skysmash.png" width="76" alt="Sky Smash"></a><br><b>Sky Smash</b><br><sub>Brick breaker in the sky</sub><br><sub><a href="https://apps.apple.com/app/id6843610920">iOS</a> · Android soon</sub></td>
+</tr>
+<tr>
 <td align="center"><a href="https://legendarysz.com/?utm_source=github"><img src="assets/crest.png" width="76" alt="LegendarySZ Apps"></a><br><b>All apps</b><br><sub>legendarysz.com</sub></td>
 </tr>
 </table>
