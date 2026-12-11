@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://shahbaz.legendarysz.com/?utm_source=github"><img src="https://img.shields.io/badge/Portfolio-shahbaz.legendarysz.com-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/shahbaz-tariq786/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://legendarysz.com/?utm_source=github"><img src="https://img.shields.io/badge/Studio-LegendarySZ_Apps-c9a24d?style=for-the-badge&logo=starship&logoColor=white" alt="LegendarySZ Apps"></a>
+  <a href="https://legendarysz.com/?utm_source=github"><img src="https://img.shields.io/badge/Studio-LegendarySZ-c9a24d?style=for-the-badge&logo=starship&logoColor=white" alt="LegendarySZ"></a>
 </p>
 <p align="center">
   <a href="https://play.google.com/store/apps/dev?id=7597852381844129862"><img src="https://img.shields.io/badge/Google_Play-11_live-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play"></a>
@@ -19,7 +19,7 @@
 I'm a native mobile developer from Karachi with **3+ years** of building Android apps in **Kotlin** and iOS apps in **Swift / SwiftUI**. I care about apps that feel fast, look clean, and get used every day.
 
 - 📱 **Android Developer @ PakData** on **Quran Majeed** (10M+ downloads)
-- 🚀 **Founder of LegendarySZ Apps**: **22 apps and games live** on Google Play and the App Store, **30K+ downloads**. I do the product, design, code, testing, publishing, ASO and analytics myself.
+- 🚀 **Founder of LegendarySZ**: **22 apps and games live** on Google Play and the App Store, **30K+ downloads**. I do the product, design, code, testing, publishing, ASO and analytics myself.
 - 🔒 The code for my live apps is in **private repos**, so most of the green squares below come from private work.
 
 ---
@@ -40,7 +40,7 @@ I'm a native mobile developer from Karachi with **3+ years** of building Android
 </td>
 <td width="50%" valign="top">
 
-**LegendarySZ Apps · my studio**
+**LegendarySZ · my studio**
 - **Native twins:** each Islamic app is built twice, in Kotlin + Compose and in SwiftUI, and both work the same
 - **7 games in Godot 4**, each with its own world, music and mascot
 - **Monetization:** AdMob with mediation, Play Billing, StoreKit 2, coin economy with server rewards
@@ -82,7 +82,7 @@ I'm a native mobile developer from Karachi with **3+ years** of building Android
 <td align="center"><a href="https://apps.apple.com/app/id6843610920"><img src="assets/icons/skysmash.png" width="76" alt="Sky Smash"></a><br><b>Sky Smash</b><br><sub>Brick breaker in the sky</sub><br><sub><a href="https://apps.apple.com/app/id6843610920">iOS</a> · Android soon</sub></td>
 </tr>
 <tr>
-<td align="center"><a href="https://legendarysz.com/?utm_source=github"><img src="assets/crest.png" width="76" alt="LegendarySZ Apps"></a><br><b>All apps</b><br><sub>legendarysz.com</sub></td>
+<td align="center"><a href="https://legendarysz.com/?utm_source=github"><img src="assets/crest.png" width="76" alt="LegendarySZ"></a><br><b>All apps</b><br><sub>legendarysz.com</sub></td>
 </tr>
 </table>
 
