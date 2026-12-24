@@ -8,8 +8,8 @@
   <a href="https://legendarysz.com/?utm_source=github"><img src="https://img.shields.io/badge/Studio-LegendarySZ-c9a24d?style=for-the-badge&logo=starship&logoColor=white" alt="LegendarySZ"></a>
 </p>
 <p align="center">
-  <a href="https://play.google.com/store/apps/dev?id=7597852381844129862"><img src="https://img.shields.io/badge/Google_Play-11_live-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play"></a>
-  <a href="https://apps.apple.com/us/developer/shahbaz-tariq/id6785266546"><img src="https://img.shields.io/badge/App_Store-live-000000?style=for-the-badge&logo=apple&logoColor=white" alt="App Store"></a>
+  <a href="https://play.google.com/store/apps/dev?id=7597852381844129862"><img src="https://img.shields.io/badge/Google_Play-12_live-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play"></a>
+  <a href="https://apps.apple.com/us/developer/shahbaz-tariq/id6785266546"><img src="https://img.shields.io/badge/App_Store-11_live-000000?style=for-the-badge&logo=apple&logoColor=white" alt="App Store"></a>
 </p>
 
 ---
@@ -31,18 +31,19 @@ I'm a native mobile developer from Karachi with **3+ years** of building Android
 <td width="50%" valign="top">
 
 **Quran Majeed · PakData**
-- Rebuilt the audio engine on **Media3 / ExoPlayer** (better seeking, audio and text stay in sync)
+- Rebuilt the audio engine on **Media3**: one service for the app, notification and **Android Auto** (18 legacy files removed)
+- Built the first **Wear OS** app: on-watch prayer times, 114 surahs offline, complications and **watch faces**
+- **Word-by-word** recitation that follows the reciter and playback speed
 - **Playlists** end to end with Compose, Room and Media3, in 15 languages
-- The app's first **Wear OS** app (with complications) and **Android Auto**
-- A **word-by-word** audio and text sync engine that works with many reciters
-- Moved screens to **Compose** with Arabic and Urdu **RTL**, deep links across 30+ flows
+- New **theme system** (9 palettes, true dark) and **Compose** screens with Arabic and Urdu **RTL**
+- Cut the watch APK from **78 MB to 35 MB**, added **Baseline Profiles** to phone and watch
 
 </td>
 <td width="50%" valign="top">
 
 **LegendarySZ · my studio**
-- **Native twins:** each Islamic app is built twice, in Kotlin + Compose and in SwiftUI, and both work the same
-- **7 games in Godot 4**, each with its own world, music and mascot
+- **Native twins:** 4 apps, each built twice, in Kotlin for Android and Swift for iOS, and both work the same
+- **8 games in Godot 4**, each with its own world, music and mascot
 - **Monetization:** AdMob with mediation, Play Billing, StoreKit 2, coin economy with server rewards
 - **Retention:** streaks, weekly leaderboards, widgets, smart reminders
 - **Growth:** my own ASO in 9 languages and a daily short video on 4 platforms
@@ -61,8 +62,8 @@ I'm a native mobile developer from Karachi with **3+ years** of building Android
 <tr>
 <td align="center" width="25%"><a href="https://play.google.com/store/apps/details?id=com.legendarysz.islamicdua"><img src="assets/icons/islamicdua.png" width="76" alt="Islamic Duas"></a><br><b>Islamic Duas</b><br><sub>18K+ downloads · ⭐ 4.7</sub><br><sub><a href="https://play.google.com/store/apps/details?id=com.legendarysz.islamicdua">Android</a> · <a href="https://apps.apple.com/us/app/islamic-duas-azkar-tasbeeh/id6785266544">iOS</a></sub></td>
 <td align="center" width="25%"><a href="https://play.google.com/store/apps/details?id=com.legendarysz.allahmuhammadnames"><img src="assets/icons/allahnames.png" width="76" alt="Allah Muhammad Names"></a><br><b>99 Names</b><br><sub>8.5K+ downloads · ⭐ 4.7</sub><br><sub><a href="https://play.google.com/store/apps/details?id=com.legendarysz.allahmuhammadnames">Android</a> · <a href="https://apps.apple.com/us/app/allah-muhammad-names-audio/id6785414264">iOS</a></sub></td>
-<td align="center" width="25%"><a href="https://play.google.com/store/apps/details?id=com.legendarysz.hadees"><img src="assets/icons/hadees.png" width="76" alt="Hadees"></a><br><b>Hadees</b><br><sub>Bukhari & Muslim</sub><br><sub><a href="https://play.google.com/store/apps/details?id=com.legendarysz.hadees">Android</a> · <a href="https://apps.apple.com/us/app/hadees-hadith-bukhari-muslim/id6801777391">iOS</a></sub></td>
-<td align="center" width="25%"><a href="https://play.google.com/store/apps/details?id=com.legendarysz.mindgym"><img src="assets/icons/mindgym.png" width="76" alt="Mind Gym"></a><br><b>Mind Gym</b><br><sub>14 brain tests</sub><br><sub><a href="https://play.google.com/store/apps/details?id=com.legendarysz.mindgym">Android</a> · <a href="https://apps.apple.com/us/app/mind-gym-human-benchmark-test/id6785429372">iOS</a></sub></td>
+<td align="center" width="25%"><a href="https://play.google.com/store/apps/details?id=com.legendarysz.hadees"><img src="assets/icons/hadees.png" width="76" alt="Hadees"></a><br><b>Hadees</b><br><sub>1K+ downloads · 500 hadith</sub><br><sub><a href="https://play.google.com/store/apps/details?id=com.legendarysz.hadees">Android</a> · <a href="https://apps.apple.com/us/app/hadees-hadith-bukhari-muslim/id6801777391">iOS</a></sub></td>
+<td align="center" width="25%"><a href="https://play.google.com/store/apps/details?id=com.legendarysz.mindgym"><img src="assets/icons/mindgym.png" width="76" alt="Mind Gym"></a><br><b>Mind Gym</b><br><sub>2.5K+ downloads · ⭐ 4.4</sub><br><sub><a href="https://play.google.com/store/apps/details?id=com.legendarysz.mindgym">Android</a> · <a href="https://apps.apple.com/us/app/mind-gym-human-benchmark-test/id6785429372">iOS</a></sub></td>
 </tr>
 </table>
 
@@ -72,7 +73,7 @@ I'm a native mobile developer from Karachi with **3+ years** of building Android
 <tr>
 <td align="center" width="25%"><a href="https://play.google.com/store/apps/details?id=com.legendarysz.stack"><img src="assets/icons/stack.png" width="76" alt="Stack Tower"></a><br><b>Stack Tower</b><br><sub>Tap to build high</sub><br><sub><a href="https://play.google.com/store/apps/details?id=com.legendarysz.stack">Android</a> · <a href="https://apps.apple.com/us/app/stack-block-tower-stacking/id6814873793">iOS</a></sub></td>
 <td align="center" width="25%"><a href="https://play.google.com/store/apps/details?id=com.legendarysz.game2048"><img src="assets/icons/game2048.png" width="76" alt="2048 Mergewise"></a><br><b>2048 / Mergewise</b><br><sub>A clock tower to fix</sub><br><sub><a href="https://play.google.com/store/apps/details?id=com.legendarysz.game2048">Android</a> · <a href="https://apps.apple.com/us/app/mergewise-clock-tower-puzzle/id6816468827">iOS</a></sub></td>
-<td align="center" width="25%"><a href="https://play.google.com/store/apps/details?id=com.legendarysz.arrows"><img src="assets/icons/arrows.png" width="76" alt="Arrows"></a><br><b>Arrows</b><br><sub>A fireworks tap puzzle</sub><br><sub><a href="https://play.google.com/store/apps/details?id=com.legendarysz.arrows">Android</a> · <a href="https://apps.apple.com/us/app/fizzbang-fireworks-puzzle/id6816505784">iOS</a></sub></td>
+<td align="center" width="25%"><a href="https://play.google.com/store/apps/details?id=com.legendarysz.arrows"><img src="assets/icons/arrows.png" width="76" alt="Arrows"></a><br><b>Arrows / FizzBang</b><br><sub>A fireworks tap puzzle</sub><br><sub><a href="https://play.google.com/store/apps/details?id=com.legendarysz.arrows">Android</a> · <a href="https://apps.apple.com/us/app/fizzbang-fireworks-puzzle/id6816505784">iOS</a></sub></td>
 <td align="center" width="25%"><a href="https://play.google.com/store/apps/details?id=com.legendarysz.brewpop"><img src="assets/icons/brewpop.png" width="76" alt="Brew Pop"></a><br><b>Brew Pop</b><br><sub>Water sort in a potion shop</sub><br><sub><a href="https://play.google.com/store/apps/details?id=com.legendarysz.brewpop">Android</a> · <a href="https://apps.apple.com/us/app/brew-pop-pips-potion-shop/id6820856910">iOS</a></sub></td>
 </tr>
 <tr>
@@ -96,7 +97,7 @@ I'm a native mobile developer from Karachi with **3+ years** of building Android
 
 | Area | Tools |
 |---|---|
-| **Android** | Kotlin, Java, Jetpack Compose, MVVM, Hilt, Room, Coroutines / Flow, Media3, WorkManager, Wear OS, Android Auto |
+| **Android** | Kotlin, Java, Jetpack Compose, MVVM, Hilt, Room, Coroutines / Flow, Media3, WorkManager, Wear OS, Watch Face Push, Android Auto, Baseline Profiles |
 | **iOS** | Swift, SwiftUI, StoreKit 2, WidgetKit, Combine, async/await |
 | **Games** | Godot 4, GDScript, shaders, tweens and game feel |
 | **Backend & growth** | Firebase (Auth, Firestore, Cloud Functions, FCM, Crashlytics, Remote Config), AdMob mediation, Play Billing, ASO |
